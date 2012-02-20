@@ -34,6 +34,23 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 	RewriteRule ^(.*)$ index.php?/$1 [L]
 
+*If you intend to create pages with the same names as the folders you can use something like this:*
+
+	<IfModule mod_rewrite.c>
+		RewriteEngine On
+		RewriteBase /
+
+		# If the file has no size (folders and none existing files)
+		# then rewrite to the index.php file
+		RewriteCond %{REQUEST_FILENAME} !-s
+		RewriteRule ^(.*)$ index.php/$1 [L]
+	</IfModule>
+
+	<IfModule !mod_rewrite.c>
+		ErrorDocument 404 /index.php
+	</IfModule> 
+
+*one issue with this setup is when you need to access files in folders you will have to specify the full path e.g. `/upgrade/` becomes `/upgrade/index.php`*
 
 ## 2. Update your config.php file and set ‘index_page’ to an empty string
 
