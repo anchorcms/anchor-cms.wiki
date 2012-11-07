@@ -3,7 +3,7 @@ This article explains how to take away “index.php” from your URLs. However, 
 You need to perform the following steps to get this working:
 
 1. Create a .htaccess file to configure the rewrite engine
-2. Set ‘index_page’ to an empty string
+2. Set ‘index_page’ (`index` for 0.8+) to an empty string
 3. Make sure your apache uses the mod_rewrite module
 4. Make sure apache is configured to accept needed .htaccess directives
 5. Restart apache and test
@@ -56,7 +56,7 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 Open your config.php 
 
-and find the line that assigns ‘index_page’ a value, usually:
+and find the line that assigns ‘index_page’  (`index` for 0.8+) a value, usually:
 
 	'index_page' = "index.php",
 
