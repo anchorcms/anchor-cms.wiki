@@ -52,17 +52,17 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 *one issue with this setup is when you need to access files in folders you will have to specify the full path e.g. `/upgrade/` becomes `/upgrade/index.php`*
 
-## 2. Update your config.php file and set ‘index_page’ to an empty string
+## 2. Update your config.php file and set ‘index’ to an empty string
 
 Open your config.php 
 
-and find the line that assigns ‘index_page’  (’index’ for 0.8+) a value, usually:
+and find the line that assigns ‘index’  (’index’ for 0.8+) a value, usually:
 
-	'index_page' = "index.php",
+	'index' = "index.php",
 
 and change it to:
 
-	'index_page' = '',
+	'index' = '',
 
 Save the file.
 
