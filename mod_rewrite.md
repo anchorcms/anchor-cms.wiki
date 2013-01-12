@@ -58,11 +58,11 @@ Open your config.php
 
 and find the line that assigns ‘index’  (’index’ for 0.8+) a value, usually:
 
-	'index' = "index.php",
+	'index' => "index.php",
 
 and change it to:
 
-	'index' = '',
+	'index' => '',
 
 Save the file.
 
