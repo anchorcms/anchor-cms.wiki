@@ -28,33 +28,21 @@ lets tar gzip it to a safe location.
 
 	For example, my old config database detail would simply copy from this:
 
-	return array(
-		//  MySQL database details
-		'database' => array(
-			'host' => 'anchor-cms-demo.mysql.eu1.frbit.com',
-			'port' => '3306',
-			'username' => 'anchor-cms-demo',
-			'password' => 'my-awesome-password',
-			'name' => 'anchorcms',
-			'collation' => 'utf8_bin'
+		'host' => 'anchor-cms-demo.mysql.eu1.frbit.com',
+		'port' => '3306',
+		'username' => 'anchor-cms-demo',
+		'password' => 'my-awesome-password',
+		'name' => 'anchorcms',
+		'collation' => 'utf8_bin'
 
 	To this:
 
-	return array(
-
-		'default' => 'mysql',
-
-		'fetch' => PDO::FETCH_OBJ,
-
-		'connections' => array(
-
-			'mysql' => array(
-				'driver' => 'mysql',
-				'hostname' => 'anchor-cms-demo.mysql.eu1.frbit.com',
-				'port' => 3306,
-				'username' => 'anchor-cms-demo',
-				'password' => 'my-awesome-password',
-				'database' => 'anchorcms'
+		'driver' => 'mysql',
+		'hostname' => 'anchor-cms-demo.mysql.eu1.frbit.com',
+		'port' => 3306,
+		'username' => 'anchor-cms-demo',
+		'password' => 'my-awesome-password',
+		'database' => 'anchorcms'
 
 6.	Run your site and will update your database and your done.
 
