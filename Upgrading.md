@@ -1,5 +1,3 @@
-## Upgrading
-
 **Backup your database and files!**
 
 Here is an example for backup up on most servers via ssh using mysql dump:
