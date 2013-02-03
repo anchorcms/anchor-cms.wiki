@@ -12,4 +12,6 @@
 
 	**Making sure you know the MySQL details beforehand always helps, and is required by the installer. If you don’t know them, please speak to your webhost.**
 
-The installed tries to detect if you are running apache with mod_rewrite enabled, but sometimes if fails :(. If it worked you should now have a .htaccess file in your `/public_html/anchor` folder, if not and it should you can do this manually by copying the default one from `install/storage/htaccess.distro` and editing the `{base}` and `{index}` placeholders.
+##### Clean URLs
+
+The installer tries to detect if you are running apache with mod_rewrite enabled, but sometimes if fails :(. If it worked you should now have a .htaccess file in your `/public_html/anchor` folder, if not and it should you can do this manually by copying the default one from `install/storage/htaccess.distro` and editing the `{base}` and `{index}` placeholders.
