@@ -3,7 +3,7 @@ This article explains how to take away “index.php” from your URLs. However, 
 You need to perform the following steps to get this working:
 
 1. Create a .htaccess file to configure the rewrite engine
-2. Set ‘index_page’ (’index’ for 0.8+) to an empty string
+2. Set ‘index’ to an empty string
 3. Make sure your apache uses the mod_rewrite module
 4. Make sure apache is configured to accept needed .htaccess directives
 5. Restart apache and test
@@ -26,7 +26,7 @@ Create a new file named .htaccess and put it in your web directory
 
 	<IfModule !mod_rewrite.c>
 		ErrorDocument 404 /index.php
-	</IfModule> 
+	</IfModule>
 
 If your installation is not in the server root you will need to amend the RewriteBase line from “RewriteBase /” to “RewriteBase /folder/”
 
@@ -48,13 +48,11 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 	<IfModule !mod_rewrite.c>
 		ErrorDocument 404 /index.php
-	</IfModule> 
+	</IfModule>
 
-*one issue with this setup is when you need to access files in folders you will have to specify the full path e.g. `/upgrade/` becomes `/upgrade/index.php`*
+## 2. Update your anchor/config/application.php file and set ‘index’ to an empty string
 
-## 2. Update your config.php file and set ‘index’ to an empty string
-
-Open your config.php 
+Open your config.php
 
 and find the line that assigns ‘index’  (’index’ for 0.8+) a value, usually:
 
@@ -70,13 +68,13 @@ Save the file.
 
 This means that the apache must be configured to load the mod_rewrite module (or it might have it compiled-in). For module inclusion, usually you have to look for a line like this in httpd.conf or a file loaded by it (hint: use some quick file search utility to grep files with lines containing ‘rewrite’ string):
 
-	LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so 
+	LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so
 
 If you’re running Apache2 type `a2enmod` in the console and when prompted `rewrite` to enable mod_rewrite.
 
 On a Windows machine this line might look this way:
 
-	LoadModule rewrite_module modules/mod_rewrite.so 
+	LoadModule rewrite_module modules/mod_rewrite.so
 
 If it is commented out (# in front), make sure to uncomment it and save the file. Checking if the corresponding module exists may be a good idea as well (but it usually does).
 
@@ -90,8 +88,8 @@ It seems to be sufficient if you add these two lines to your <Directory> section
 		...
 		Options FollowSymLinks
 		AllowOverride FileInfo
-		...  
-	</Directory> 
+		...
+	</Directory>
 
 There might be other Options listed, just make sure you have FollowSymLinks as well.
 
@@ -102,7 +100,7 @@ Should you get a 500 Internal Server Error, try the following syntax:
 		AllowOverride AuthConfig FileInfo
 		Order allow,deny
 		Allow from all
-	</Directory> 
+	</Directory>
 
 ## 5. Restart apache and test your application
 
