@@ -20,13 +20,13 @@ lets tar gzip it to a safe location.
 
 4.	Copy the database and application sample files from the installer to your new anchor folder.
 
-	cp install/storage/application.distro.php anchor/config/application.php
+		cp install/storage/application.distro.php anchor/config/application.php
 
-	cp install/storage/database.distro.php anchor/config/database.php
+		cp install/storage/database.distro.php anchor/config/database.php
 
 5.	Edit the new files and copy the details from your old config.php file.
 
-	For example, my old config database detail would simply copy from this:
+	For example, my old config database details would simply copy from this:
 
 		'host' => 'anchor-cms-demo.mysql.eu1.frbit.com',
 		'port' => '3306',
@@ -44,7 +44,7 @@ lets tar gzip it to a safe location.
 		'password' => 'my-awesome-password',
 		'database' => 'anchorcms'
 
-6.	Run your site and will update your database and your done.
+6.	Run your site and your done.
 
 
 # 0.8 and above
