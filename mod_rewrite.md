@@ -38,11 +38,9 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 	RewriteCond %{REQUEST_FILENAME} !-d
 
-## 2. Update your anchor/config/application.php file and set ‘index’ to an empty string
+## 2. Set ‘index’ to an empty string
 
-Open your config.php
-
-and find the line that assigns ‘index’  (’index’ for 0.8+) a value, usually:
+Open your `anchor/config/app.php` file and find the line that assigns ‘index’ a value, usually:
 
 	'index' => "index.php",
 
@@ -70,7 +68,7 @@ If it is commented out (# in front), make sure to uncomment it and save the file
 
 This means that apache is explicitly configured to allow .htaccess files to override those directives that you use in your .htaccess file from step 1. above.
 
-It seems to be sufficient if you add these two lines to your <Directory> section where you configure the document root for your CI application:
+It seems to be sufficient if you add these two lines to your <Directory> section where you configure the document root for your application:
 
 	<Directory "/some/absolute/path/htdocs">
 		...
