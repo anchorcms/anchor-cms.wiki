@@ -1,6 +1,6 @@
 In order to remain lightweight, Anchor only supports recent versions of the languages it’s written in. As such, you will need:
 
-- A Web Server (Anchor has been tested and run on Apache, Nginx, PHP 5.4 Built server and XAMPP)
+- A Web Server (Anchor has been tested and run on Apache, Nginx, PHP 5.4 Built server, XAMPP, and WAMP 2.2 on win7)
 - PHP 5.3.6 (or newer)
 - MySQL 5.5 (and access to a database)
 
