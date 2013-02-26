@@ -34,21 +34,9 @@ If your installation is not in the server root you will need to amend the Rewrit
 
 	RewriteRule ^(.*)$ index.php?/$1 [L]
 
-*If you intend to create pages with the same names as the folders you can use something like this:*
+*If you intend to create pages with the same names as the folders you can removing the following line:*
 
-	<IfModule mod_rewrite.c>
-		RewriteEngine On
-		RewriteBase /
-
-		# If the file has no size (folders and none existing files)
-		# then rewrite to the index.php file
-		RewriteCond %{REQUEST_FILENAME} !-s
-		RewriteRule ^(.*)$ index.php/$1 [L]
-	</IfModule>
-
-	<IfModule !mod_rewrite.c>
-		ErrorDocument 404 /index.php
-	</IfModule>
+	RewriteCond %{REQUEST_FILENAME} !-d
 
 ## 2. Update your anchor/config/application.php file and set ‘index’ to an empty string
 
