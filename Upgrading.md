@@ -59,6 +59,6 @@ lets tar gzip it to a safe location.
 
 1.	Download the latest version
 
-2.	Extract the archive and copy/paste/overwrite the `anchor` folder and the `system` folder
+2.	Extract the archive and copy/paste/overwrite the `anchor` folder and the `system` folder and the `index.php` file
 
 3.	Done!
