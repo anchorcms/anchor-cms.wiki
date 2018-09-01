@@ -1,3 +1,3 @@
 Welcome to the Anchor-CMS wiki!
 
-Please checkout our docs [here](docs.anchorcms.com)
+Please checkout our docs [here](https://docs.anchorcms.com)
